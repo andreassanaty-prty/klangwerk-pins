@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Klangwerk Daily Flashcards</title>
+    <link>https://klang-werk.net</link>
+    <description>Daily active-recall flashcards with studio-quality audio across 15 languages.</description>
+    <item>
+      <title>How to say "I'm keeping my fingers crossed for you." in German: Ich drücke dir die Daumen.</title>
+      <link>https://klang-werk.net/go/pinterest?card=de-001</link>
+      <guid isPermaLink="false">klangwerk-pin-de-001</guid>
+      <pubDate>Sun, 20 Dec 2026 22:31:41 +0000</pubDate>
+      <description>German Flashcard: "I'm keeping my fingers crossed for you." = Ich drücke dir die Daumen.. Literally: 'I press the thumbs for you.' In Germany, people press their thumbs for luck. Try 5 studio-voice cards free — pay once, no subscriptions.</description>
+      <enclosure url="https://andreassanaty-prty.github.io/klangwerk-pins/images/de-001.png" length="96492" type="image/png" />
+    </item>
+  </channel>
+</rss>
